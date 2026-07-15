@@ -1,0 +1,5 @@
+# Build-Ausgabe (EXE wird als GitHub-Release veröffentlicht)
+bin/
+# wird beim Build von make_icon.ps1 erzeugt
+app.ico
+.claude/
